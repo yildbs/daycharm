@@ -4,9 +4,9 @@
   "board": "CoreInk K048",
   "chip": "ESP32",
   "version": "battery-wake-1",
-  "revision": "ad8ba77deb0014acf559542dea11dc6f57f2bb36",
-  "release": "ad8ba77deb00-9059d043f4ee",
-  "builtAt": "2026-11-30T23:24:48.070396+00:00",
+  "revision": "8c55094e45329a44d33b0e9d70929d30c78782c8",
+  "release": "8c55094e4532-9059d043f4ee",
+  "builtAt": "2026-11-30T23:54:52.849785+00:00",
   "flash": {
     "mode": "dio",
     "frequency": "40m",
@@ -14,25 +14,25 @@
   },
   "parts": [
     {
-      "path": "releases/ad8ba77deb00-9059d043f4ee/bootloader.bin",
+      "path": "releases/8c55094e4532-9059d043f4ee/bootloader.bin",
       "offset": 4096,
       "size": 17536,
       "sha256": "3d234a7471f67b013686dabd4dee7c1fa915c9928463616a94bc9297acf1abf8"
     },
     {
-      "path": "releases/ad8ba77deb00-9059d043f4ee/partitions.bin",
+      "path": "releases/8c55094e4532-9059d043f4ee/partitions.bin",
       "offset": 32768,
       "size": 3072,
       "sha256": "29c13cf8500aa2fed188007d9eb9a617272cb81352b74bf070eb0b8fd9f48b89"
     },
     {
-      "path": "releases/ad8ba77deb00-9059d043f4ee/boot_app0.bin",
+      "path": "releases/8c55094e4532-9059d043f4ee/boot_app0.bin",
       "offset": 57344,
       "size": 8192,
       "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
     },
     {
-      "path": "releases/ad8ba77deb00-9059d043f4ee/firmware.bin",
+      "path": "releases/8c55094e4532-9059d043f4ee/firmware.bin",
       "offset": 65536,
       "size": 1693536,
       "sha256": "c341e8d587aa4d31da42a7ae129ee46a10f553b3a3adf585e1914ae3dfbdd923"
