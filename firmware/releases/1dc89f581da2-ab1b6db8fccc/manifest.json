@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "name": "Daycharm",
+  "board": "CoreInk K048",
+  "chip": "ESP32",
+  "version": "fortune-backgrounds-1",
+  "revision": "1dc89f581da296a3217e0abcfb8f96b070f9d4f9",
+  "release": "1dc89f581da2-ab1b6db8fccc",
+  "builtAt": "2026-11-30T07:45:15.539303+00:00",
+  "flash": {
+    "mode": "dio",
+    "frequency": "40m",
+    "size": "4MB"
+  },
+  "parts": [
+    {
+      "path": "releases/1dc89f581da2-ab1b6db8fccc/bootloader.bin",
+      "offset": 4096,
+      "size": 17536,
+      "sha256": "3d234a7471f67b013686dabd4dee7c1fa915c9928463616a94bc9297acf1abf8"
+    },
+    {
+      "path": "releases/1dc89f581da2-ab1b6db8fccc/partitions.bin",
+      "offset": 32768,
+      "size": 3072,
+      "sha256": "29c13cf8500aa2fed188007d9eb9a617272cb81352b74bf070eb0b8fd9f48b89"
+    },
+    {
+      "path": "releases/1dc89f581da2-ab1b6db8fccc/boot_app0.bin",
+      "offset": 57344,
+      "size": 8192,
+      "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+      "path": "releases/1dc89f581da2-ab1b6db8fccc/firmware.bin",
+      "offset": 65536,
+      "size": 1692032,
+      "sha256": "92a33ec2d50d1c26894bad901381c3b6d9cae15ee6ff05f98a04aa75d75b2c01"
+    }
+  ]
+}
