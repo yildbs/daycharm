@@ -3,10 +3,17 @@
   "name": "Daycharm",
   "board": "CoreInk K048",
   "chip": "ESP32",
-  "version": "battery-wake-1",
-  "revision": "8c55094e45329a44d33b0e9d70929d30c78782c8",
-  "release": "8c55094e4532-9059d043f4ee",
-  "builtAt": "2026-11-30T23:54:52.849785+00:00",
+  "version": "0.1.0",
+  "build": 1,
+  "protocol": 2,
+  "releaseNotes": {
+    "ko": "포춘·앨범 모드, 예약 갱신과 버튼 조작을 지원해요.\nBluetooth로 시각을 맞추고 Lua·설정·데이터를 전송할 수 있어요.",
+    "en": "Fortune and album modes with scheduled refreshes and button controls.\nSync the clock and transfer Lua, settings, and data over Bluetooth.",
+    "zh-Hans": "支持幸运和相册模式、定时刷新及按键操作。\n通过蓝牙同步时间并传输 Lua、设置和数据。"
+  },
+  "revision": "e4caeba4112a3391bedaf37a4bf6994f60b000b1",
+  "release": "1-e4caeba4112a-fb28627e7253",
+  "builtAt": "2026-12-01T02:09:51.214103+00:00",
   "flash": {
     "mode": "dio",
     "frequency": "40m",
@@ -14,28 +21,28 @@
   },
   "parts": [
     {
-      "path": "releases/8c55094e4532-9059d043f4ee/bootloader.bin",
+      "path": "releases/1-e4caeba4112a-fb28627e7253/bootloader.bin",
       "offset": 4096,
       "size": 17536,
       "sha256": "3d234a7471f67b013686dabd4dee7c1fa915c9928463616a94bc9297acf1abf8"
     },
     {
-      "path": "releases/8c55094e4532-9059d043f4ee/partitions.bin",
+      "path": "releases/1-e4caeba4112a-fb28627e7253/partitions.bin",
       "offset": 32768,
       "size": 3072,
       "sha256": "29c13cf8500aa2fed188007d9eb9a617272cb81352b74bf070eb0b8fd9f48b89"
     },
     {
-      "path": "releases/8c55094e4532-9059d043f4ee/boot_app0.bin",
+      "path": "releases/1-e4caeba4112a-fb28627e7253/boot_app0.bin",
       "offset": 57344,
       "size": 8192,
       "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
     },
     {
-      "path": "releases/8c55094e4532-9059d043f4ee/firmware.bin",
+      "path": "releases/1-e4caeba4112a-fb28627e7253/firmware.bin",
       "offset": 65536,
-      "size": 1693536,
-      "sha256": "c341e8d587aa4d31da42a7ae129ee46a10f553b3a3adf585e1914ae3dfbdd923"
+      "size": 1699248,
+      "sha256": "fc1240010b90f78d3a160003072277e41247ef62687a5b204544e320d87434d3"
     }
   ]
 }
